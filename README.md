@@ -1,15 +1,10 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=ffffff&size=45&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Xyuraa;Welcome+to+my+GitHub!;Let's+create+something+awesome!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=ffffff&size=42&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Jarot+(Xyuraa);Android+%26+Automation+Developer;Building+Mobile+Apps+%26+Workflow+Tools)](https://git.io/typing-svg)
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/e1/7a/b9/e17ab9681bec36303a67cd0e13a7b170.gif" alt="Profile GIF" width="850" style="border-radius: 12px;" />
-</p>
+### Android & Automation Developer
 
-### AI Engineer & Automation Specialist
-
-I design and build **Autonomous AI Agents**, **Multi-Agent Systems**, and **Large-Scale Web Automation Pipelines**.  
-Focusing on bridging the gap between cutting-edge LLMs and real-world execution by transforming manual workflows into autonomous, intelligent, and self-healing systems.
+Building **native Android applications** with Kotlin & Jetpack Compose, alongside **automation tools, CLI utilities, and chat bots** in Python and Node.js.
 
 <br>
 
@@ -17,74 +12,71 @@ Focusing on bridging the gap between cutting-edge LLMs and real-world execution 
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/Xyura011)
 [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@icelll_267)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@@HackerFf_785)
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@HackerFf_785)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jarotttttt)
 
 <br>
 
-# Tech Stack
+## Tech Stack
 
-### Artificial Intelligence & LLM Frameworks
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+### Android & Mobile
+![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
 
-<br>
-
-### Full-Stack & Core Languages
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+### Automation, Bots & Scripting
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+### Data, CI & Tools
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <br>
-
-### Automation, Protocols & Infrastructure
-![Selenium](https://img.shields.io/badge/SeleniumBase-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white)
-![Zapo Engine](https://img.shields.io/badge/Zapo_Engine-7C3AED?style=for-the-badge&logo=whatsapp&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-<br><br>
 
 ## Featured Projects
 
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h3><a href="https://github.com/Jarotttttt/X-BOT">X-BOT</a></h3>
-      <p>WhatsApp stealth moderation & reaction-triggered automation bot built on the Zapo framework.</p>
-      <code>TypeScript</code> · <code>zapo-js</code> · <code>SQLite</code>
+      <h3><a href="https://github.com/Jarotttttt/X-Guard">X-Guard</a></h3>
+      <p>Local anti-theft Android app with Device Admin monitoring, CameraX front capture, location snapshots, encrypted Telegram alerts, and gapless alarms.</p>
+      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>CameraX</code> · <code>Room</code>
     </td>
     <td width="50%" align="center">
-      <h3><a href="https://github.com/Jarotttttt/MovieFlow">MovieFlow AI</a></h3>
-      <p>Multi-threaded account automation & workflow suite with CustomTkinter and Selenium stealth.</p>
-      <code>Python</code> · <code>CustomTkinter</code> · <code>SeleniumBase</code>
+      <h3><a href="https://github.com/Jarotttttt/Xoiper">Xoiper</a></h3>
+      <p>Native Android SIP VoIP softphone with a Neobrutalism UI powered by Linphone SDK, auto transport wizard, and DTMF dialer.</p>
+      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Linphone SDK</code> · <code>Room</code>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <h3><a href="https://github.com/Jarotttttt/AutoPix">AutoPix v3.0</a></h3>
-      <p>Automated batch video generator & downloader for PixVerse with dynamic account allocation.</p>
-      <code>Python</code> · <code>SeleniumBase UC</code> · <code>CustomTkinter</code>
+      <h3><a href="https://github.com/Jarotttttt/X-BOT">X-BOT</a></h3>
+      <p>WhatsApp moderation, media status, and VOIP automation bot with a modular plugin registry.</p>
+      <code>JavaScript</code> · <code>Node.js</code> · <code>zapo-js</code> · <code>SQLite</code>
     </td>
     <td width="50%" align="center">
-      <h3><a href="https://github.com/Jarotttttt/LTZ-Auto-Flow">LTZ Auto Flow</a></h3>
-      <p>Chrome Extension (MV3) for batch Text-to-Image creation on Google Flow with live queue.</p>
-      <code>JavaScript</code> · <code>Chrome MV3</code> · <code>CDP</code>
+      <h3><a href="https://github.com/Jarotttttt/OwiBot">OwiBot</a></h3>
+      <p>Lightweight personal AI assistant controlled from Telegram with layered memory, provider routing, and secret redaction.</p>
+      <code>Python</code> · <code>Telegram Bot</code> · <code>LLM Agents</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3><a href="https://github.com/Jarotttttt/whatsweb">WhatsWeb</a></h3>
+      <p>Lightweight native Android client for WhatsApp Web with desktop viewport scaling, biometric app lock, and media download/upload support.</p>
+      <code>Kotlin</code> · <code>Android WebView</code> · <code>Biometric</code>
+    </td>
+    <td width="50%" align="center">
+      <h3><a href="https://github.com/Jarotttttt/autoedit">autoedit</a></h3>
+      <p>Automated video renderer combining audio narration, sequential media, and Whisper/SRT captions with a PySide6 desktop GUI.</p>
+      <code>Python</code> · <code>PySide6</code> · <code>Whisper</code> · <code>FFmpeg</code>
     </td>
   </tr>
 </table>
@@ -93,11 +85,11 @@ Focusing on bridging the gap between cutting-edge LLMs and real-world execution 
 
 ### Contribution Graph
 
-<img src="https://raw.githubusercontent.com/adeeteya/adeeteya/output/snake.svg" alt="Snake Contribution Animation" />
-
-<br><br>
-
-<img src="https://moe-counter.glitch.me/get/@Jarotttttt-Anya?theme=gelbooru" width="300" height="150" alt="Visitor Counter" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jarotttttt/Jarotttttt/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jarotttttt/Jarotttttt/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Jarotttttt/Jarotttttt/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 <br><br>
 
@@ -105,6 +97,6 @@ Focusing on bridging the gap between cutting-edge LLMs and real-world execution 
 
 <br>
 
-<b>© 2026 Jarot (Xyuraa) • AI Engineer & Automation Specialist</b>
+<b>© 2026 Jarot (Xyuraa) • Android & Automation Developer</b>
 
 </div>
