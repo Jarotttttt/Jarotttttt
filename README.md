@@ -19,4 +19,8 @@ Android & Automation Developer
   <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Jarotttttt/Jarotttttt/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
+<br><br>
+
+<i>"Talk is cheap. Show me the code."</i> — <b>Linus Torvalds</b>
+
 </div>
